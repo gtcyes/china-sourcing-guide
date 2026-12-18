@@ -21,7 +21,7 @@ Free · published in 24 languages · current edition 2027/28
 
 One publication, in three forms: the **handbook** (PDF), the **supplier toolkit** (Excel) and the **manufacturing clusters directory** (Excel), each in the languages listed above. Everything here is a finished file — nothing to build, nothing to install.
 
-[Handbook](china-sourcing-handbook/) · [Toolkit](supplier-toolkit-excel/) · [Clusters](manufacturing-clusters-directory/)
+[Handbook](china-sourcing-handbook/) · [Toolkit](china-supplier-toolkit/) · [Clusters](china-manufacturing-clusters/)
 
 **Editions change; links don't.** The guide is revised as rules, prices and practice change. A new edition **replaces the files in place, under the same names**, so links on this page — and any link you have already shared — keep working. The edition a file belongs to is printed on its cover page; earlier editions stay available in this repository's commit history.
 

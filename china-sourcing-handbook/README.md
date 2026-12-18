@@ -61,7 +61,7 @@ This folder always holds the **current edition**. When a new edition is released
 ## Which file do I need?
 
 - **Just reading** → pick your language above and download.
-- **Running a project** → also take [`supplier-toolkit-excel/`](../supplier-toolkit-excel/) and [`manufacturing-clusters-directory/`](../manufacturing-clusters-directory/).
+- **Running a project** → also take [`china-supplier-toolkit/`](../china-supplier-toolkit/) and [`china-manufacturing-clusters/`](../china-manufacturing-clusters/).
 - **One language across all three folders** → the file names carry the language at the end (`_English`, `_Japanese`, …), so the same suffix matches across folders.
 
 ---
