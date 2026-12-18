@@ -22,29 +22,29 @@ Every PDF opens with a **clickable table of contents** and carries **PDF bookmar
 
 | Language | Language (native) | File |
 |---|---|---|
-| Arabic | العربية | [`GTCYES_Handbook_2027-28_Arabic.pdf`](GTCYES_Handbook_2027-28_Arabic.pdf) |
-| Bengali | বাংলা | [`GTCYES_Handbook_2027-28_Bengali.pdf`](GTCYES_Handbook_2027-28_Bengali.pdf) |
-| Burmese | မြန်မာ | [`GTCYES_Handbook_2027-28_Burmese.pdf`](GTCYES_Handbook_2027-28_Burmese.pdf) |
-| English | English | [`GTCYES_Handbook_2027-28_English.pdf`](GTCYES_Handbook_2027-28_English.pdf) |
-| French | Français | [`GTCYES_Handbook_2027-28_French.pdf`](GTCYES_Handbook_2027-28_French.pdf) |
-| German | Deutsch | [`GTCYES_Handbook_2027-28_German.pdf`](GTCYES_Handbook_2027-28_German.pdf) |
-| Hindi | हिन्दी | [`GTCYES_Handbook_2027-28_Hindi.pdf`](GTCYES_Handbook_2027-28_Hindi.pdf) |
-| Indonesian | Bahasa Indonesia | [`GTCYES_Handbook_2027-28_Indonesian.pdf`](GTCYES_Handbook_2027-28_Indonesian.pdf) |
-| Italian | Italiano | [`GTCYES_Handbook_2027-28_Italian.pdf`](GTCYES_Handbook_2027-28_Italian.pdf) |
-| Japanese | 日本語 | [`GTCYES_Handbook_2027-28_Japanese.pdf`](GTCYES_Handbook_2027-28_Japanese.pdf) |
-| Kazakh | Қазақша | [`GTCYES_Handbook_2027-28_Kazakh.pdf`](GTCYES_Handbook_2027-28_Kazakh.pdf) |
-| Korean | 한국어 | [`GTCYES_Handbook_2027-28_Korean.pdf`](GTCYES_Handbook_2027-28_Korean.pdf) |
-| Lao | ລາວ | [`GTCYES_Handbook_2027-28_Lao.pdf`](GTCYES_Handbook_2027-28_Lao.pdf) |
-| Malay | Bahasa Melayu | [`GTCYES_Handbook_2027-28_Malay.pdf`](GTCYES_Handbook_2027-28_Malay.pdf) |
-| Persian | فارسی | [`GTCYES_Handbook_2027-28_Persian.pdf`](GTCYES_Handbook_2027-28_Persian.pdf) |
-| Portuguese (Brazil) | Português (Brasil) | [`GTCYES_Handbook_2027-28_Portuguese-Brazil.pdf`](GTCYES_Handbook_2027-28_Portuguese-Brazil.pdf) |
-| Russian | Русский | [`GTCYES_Handbook_2027-28_Russian.pdf`](GTCYES_Handbook_2027-28_Russian.pdf) |
-| Spanish (Latin America) | Español (Latinoamérica) | [`GTCYES_Handbook_2027-28_Spanish-LATAM.pdf`](GTCYES_Handbook_2027-28_Spanish-LATAM.pdf) |
-| Thai | ไทย | [`GTCYES_Handbook_2027-28_Thai.pdf`](GTCYES_Handbook_2027-28_Thai.pdf) |
-| Turkish | Türkçe | [`GTCYES_Handbook_2027-28_Turkish.pdf`](GTCYES_Handbook_2027-28_Turkish.pdf) |
-| Urdu | اردو | [`GTCYES_Handbook_2027-28_Urdu.pdf`](GTCYES_Handbook_2027-28_Urdu.pdf) |
-| Uzbek | Oʻzbekcha | [`GTCYES_Handbook_2027-28_Uzbek.pdf`](GTCYES_Handbook_2027-28_Uzbek.pdf) |
-| Vietnamese | Tiếng Việt | [`GTCYES_Handbook_2027-28_Vietnamese.pdf`](GTCYES_Handbook_2027-28_Vietnamese.pdf) |
+| Arabic | العربية | [`China_Sourcing_Handbook_2027-28_Arabic.pdf`](China_Sourcing_Handbook_2027-28_Arabic.pdf) |
+| Bengali | বাংলা | [`China_Sourcing_Handbook_2027-28_Bengali.pdf`](China_Sourcing_Handbook_2027-28_Bengali.pdf) |
+| Burmese | မြန်မာ | [`China_Sourcing_Handbook_2027-28_Burmese.pdf`](China_Sourcing_Handbook_2027-28_Burmese.pdf) |
+| English | English | [`China_Sourcing_Handbook_2027-28_English.pdf`](China_Sourcing_Handbook_2027-28_English.pdf) |
+| French | Français | [`China_Sourcing_Handbook_2027-28_French.pdf`](China_Sourcing_Handbook_2027-28_French.pdf) |
+| German | Deutsch | [`China_Sourcing_Handbook_2027-28_German.pdf`](China_Sourcing_Handbook_2027-28_German.pdf) |
+| Hindi | हिन्दी | [`China_Sourcing_Handbook_2027-28_Hindi.pdf`](China_Sourcing_Handbook_2027-28_Hindi.pdf) |
+| Indonesian | Bahasa Indonesia | [`China_Sourcing_Handbook_2027-28_Indonesian.pdf`](China_Sourcing_Handbook_2027-28_Indonesian.pdf) |
+| Italian | Italiano | [`China_Sourcing_Handbook_2027-28_Italian.pdf`](China_Sourcing_Handbook_2027-28_Italian.pdf) |
+| Japanese | 日本語 | [`China_Sourcing_Handbook_2027-28_Japanese.pdf`](China_Sourcing_Handbook_2027-28_Japanese.pdf) |
+| Kazakh | Қазақша | [`China_Sourcing_Handbook_2027-28_Kazakh.pdf`](China_Sourcing_Handbook_2027-28_Kazakh.pdf) |
+| Korean | 한국어 | [`China_Sourcing_Handbook_2027-28_Korean.pdf`](China_Sourcing_Handbook_2027-28_Korean.pdf) |
+| Lao | ລາວ | [`China_Sourcing_Handbook_2027-28_Lao.pdf`](China_Sourcing_Handbook_2027-28_Lao.pdf) |
+| Malay | Bahasa Melayu | [`China_Sourcing_Handbook_2027-28_Malay.pdf`](China_Sourcing_Handbook_2027-28_Malay.pdf) |
+| Persian | فارسی | [`China_Sourcing_Handbook_2027-28_Persian.pdf`](China_Sourcing_Handbook_2027-28_Persian.pdf) |
+| Portuguese (Brazil) | Português (Brasil) | [`China_Sourcing_Handbook_2027-28_Portuguese-Brazil.pdf`](China_Sourcing_Handbook_2027-28_Portuguese-Brazil.pdf) |
+| Russian | Русский | [`China_Sourcing_Handbook_2027-28_Russian.pdf`](China_Sourcing_Handbook_2027-28_Russian.pdf) |
+| Spanish (Latin America) | Español (Latinoamérica) | [`China_Sourcing_Handbook_2027-28_Spanish-LATAM.pdf`](China_Sourcing_Handbook_2027-28_Spanish-LATAM.pdf) |
+| Thai | ไทย | [`China_Sourcing_Handbook_2027-28_Thai.pdf`](China_Sourcing_Handbook_2027-28_Thai.pdf) |
+| Turkish | Türkçe | [`China_Sourcing_Handbook_2027-28_Turkish.pdf`](China_Sourcing_Handbook_2027-28_Turkish.pdf) |
+| Urdu | اردو | [`China_Sourcing_Handbook_2027-28_Urdu.pdf`](China_Sourcing_Handbook_2027-28_Urdu.pdf) |
+| Uzbek | Oʻzbekcha | [`China_Sourcing_Handbook_2027-28_Uzbek.pdf`](China_Sourcing_Handbook_2027-28_Uzbek.pdf) |
+| Vietnamese | Tiếng Việt | [`China_Sourcing_Handbook_2027-28_Vietnamese.pdf`](China_Sourcing_Handbook_2027-28_Vietnamese.pdf) |
 
 The Chinese master edition is the source of all of the above and is available directly from GTCYES on request.
 
