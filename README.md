@@ -1,6 +1,10 @@
-# China Sourcing & Procurement Guide 2027/28 · 中国采购与商务实战指南
+# China Sourcing & Procurement Guide · 中国采购与商务实战指南
 
-**Free, in 24 languages · 免费，24 种语言 · Published by GTCYES**
+**A download centre, not a code project · 下载中心，不是代码仓库**
+
+Free · published in 24 languages · current edition 2027/28
+
+免费 · 24 种语言 · 当前版本 2027/28 · 由 GTCYES 发布
 
 |  |  |  |  |
 |:--|:--|:--|:--|
@@ -13,10 +17,22 @@
 
 ---
 
+## What this repository is · 这个仓库是什么
+
+One publication, in three forms: the **handbook** (PDF), the **supplier toolkit** (Excel) and the **manufacturing clusters directory** (Excel), each in the languages listed above. Everything here is a finished file — nothing to build, nothing to install.
+
+[Handbook](china-sourcing-handbook/) · [Toolkit](supplier-toolkit-excel/) · [Clusters](manufacturing-clusters-directory/)
+
+**Editions change; links don't.** The guide is revised as rules, prices and practice change. A new edition **replaces the files in place, under the same names**, so links on this page — and any link you have already shared — keep working. The edition a file belongs to is printed on its cover page; earlier editions stay available in this repository's commit history.
+
+**版本会变，链接不变。** 手册会随规则、价格和实务变化持续修订。出新版时文件**同名覆盖**，所以本页链接以及你已经发出去的链接都不会失效。文件属于哪一版看封面即可，历史版本保留在提交记录中。
+
+---
+
 <a name="en"></a>
 ## English
 
-**China Sourcing & Procurement Guide 2027/28** — a free guide to buying from China, in 24 languages, published by GTCYES.
+**China Sourcing & Procurement Guide** — a free guide to buying from China, in 24 languages, published by GTCYES.
 
 This repository is a download centre. Everything here is a finished file: no code, no build steps, nothing to install.
 
@@ -33,7 +49,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 <a name="zh"></a>
 ## 中文
 
-**《中国采购与商务实战指南 2027/28》**——一份覆盖 24 种语言的对华采购指南，免费下载，由 GTCYES 编写。
+**《中国采购与商务实战指南》**——一份覆盖 24 种语言的对华采购指南，免费下载，由 GTCYES 编写。
 
 这个仓库是一个下载中心。这里只有成品文件，没有源代码，没有构建过程，也不需要安装任何东西。
 
@@ -50,7 +66,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 <a name="es"></a>
 ## Español (Latinoamérica)
 
-**Guía de Compras y Abastecimiento en China 2027/28** — una guía gratuita para comprar en China, en 24 idiomas, publicada por GTCYES.
+**Guía de Compras y Abastecimiento en China** — una guía gratuita para comprar en China, en 24 idiomas, publicada por GTCYES.
 
 Este repositorio es un centro de descargas. Todo lo que hay aquí son archivos terminados: no hay código, ni procesos de compilación, ni nada que instalar.
 
@@ -67,7 +83,7 @@ Sitio web www.gtcyes.com · Correo gtcyes.china@gmail.com · WhatsApp +852 4443 
 <a name="pt"></a>
 ## Português (Brasil)
 
-**Guia de Compras e Fornecimento na China 2027/28** — um guia gratuito para comprar da China, em 24 idiomas, publicado pela GTCYES.
+**Guia de Compras e Fornecimento na China** — um guia gratuito para comprar da China, em 24 idiomas, publicado pela GTCYES.
 
 Este repositório é um centro de downloads. Tudo aqui são arquivos prontos: sem código, sem etapas de compilação, nada para instalar.
 
@@ -84,7 +100,7 @@ Site www.gtcyes.com · E-mail gtcyes.china@gmail.com · WhatsApp +852 4443 6216 
 <a name="fr"></a>
 ## Français
 
-**Guide des Achats et de l'Approvisionnement en Chine 2027/28** — un guide gratuit pour acheter en Chine, en 24 langues, publié par GTCYES.
+**Guide des Achats et de l'Approvisionnement en Chine** — un guide gratuit pour acheter en Chine, en 24 langues, publié par GTCYES.
 
 Ce dépôt est un centre de téléchargement. Tout ici est un fichier finalisé : pas de code, pas d'étapes de compilation, rien à installer.
 
@@ -101,7 +117,7 @@ Site www.gtcyes.com · E-mail gtcyes.china@gmail.com · WhatsApp +852 4443 6216 
 <a name="de"></a>
 ## Deutsch
 
-**Leitfaden für Beschaffung und Lieferantenmanagement in China 2027/28** — ein kostenloser Leitfaden für den Einkauf in China, in 24 Sprachen, herausgegeben von GTCYES.
+**Leitfaden für Beschaffung und Lieferantenmanagement in China** — ein kostenloser Leitfaden für den Einkauf in China, in 24 Sprachen, herausgegeben von GTCYES.
 
 Dieses Repository ist eine Download-Seite. Hier liegen ausschließlich fertige Dateien: kein Code, keine Build-Schritte, nichts zu installieren.
 
@@ -118,7 +134,7 @@ Website www.gtcyes.com · E-Mail gtcyes.china@gmail.com · WhatsApp +852 4443 62
 <a name="it"></a>
 ## Italiano
 
-**Guida agli Acquisti e al Procurement in Cina 2027/28** — una guida gratuita per acquistare dalla Cina, in 24 lingue, pubblicata da GTCYES.
+**Guida agli Acquisti e al Procurement in Cina** — una guida gratuita per acquistare dalla Cina, in 24 lingue, pubblicata da GTCYES.
 
 Questo repository è un centro download. Qui ci sono solo file finiti: nessun codice, nessuna procedura di compilazione, niente da installare.
 
@@ -135,7 +151,7 @@ Sito www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 6216 �
 <a name="tr"></a>
 ## Türkçe
 
-**Çin'den Tedarik ve Satın Alma Rehberi 2027/28** — GTCYES tarafından yayımlanan, 24 dilde ücretsiz bir Çin'den satın alma rehberi.
+**Çin'den Tedarik ve Satın Alma Rehberi** — GTCYES tarafından yayımlanan, 24 dilde ücretsiz bir Çin'den satın alma rehberi.
 
 Bu depo bir indirme merkezidir. Burada yalnızca tamamlanmış dosyalar vardır: kod yok, derleme adımı yok, kurulacak bir şey yok.
 
@@ -152,7 +168,7 @@ Web www.gtcyes.com · E-posta gtcyes.china@gmail.com · WhatsApp +852 4443 6216 
 <a name="ru"></a>
 ## Русский
 
-**Руководство по закупкам и работе с поставщиками в Китае 2027/28** — бесплатное руководство о закупках в Китае на 24 языках, подготовлено GTCYES.
+**Руководство по закупкам и работе с поставщиками в Китае** — бесплатное руководство о закупках в Китае на 24 языках, подготовлено GTCYES.
 
 Этот репозиторий — центр загрузки. Здесь только готовые файлы: без кода, без этапов сборки, ничего не нужно устанавливать.
 
@@ -167,7 +183,7 @@ Web www.gtcyes.com · E-posta gtcyes.china@gmail.com · WhatsApp +852 4443 6216 
 <a name="ar"></a>
 ## العربية
 
-**دليل المشتريات والتعامل مع الموردين في الصين 2027/28** — دليل مجاني للشراء من الصين، بـ 24 لغة، من إصدار GTCYES.
+**دليل المشتريات والتعامل مع الموردين في الصين** — دليل مجاني للشراء من الصين، بـ 24 لغة، من إصدار GTCYES.
 
 هذا المستودع مركز تنزيل. كل ما فيه ملفات نهائية: لا شيفرة برمجية، ولا خطوات بناء، ولا شيء يحتاج إلى تثبيت.
 
@@ -205,7 +221,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 <a name="ur"></a>
 ## اردو
 
-**چین سے خریداری اور سپلائی گائیڈ 2027/28** — GTCYES کی جانب سے 24 زبانوں میں چین سے خریداری کی مفت گائیڈ۔
+**چین سے خریداری اور سپلائی گائیڈ** — GTCYES کی جانب سے 24 زبانوں میں چین سے خریداری کی مفت گائیڈ۔
 
 یہ ریپوزٹری ایک ڈاؤن لوڈ مرکز ہے۔ یہاں صرف تیار فائلیں ہیں: کوئی کوڈ نہیں، کوئی بلڈ مرحلہ نہیں، کچھ انسٹال کرنے کی ضرورت نہیں۔
 
@@ -224,7 +240,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 <a name="hi"></a>
 ## हिन्दी
 
-**चीन से खरीद और आपूर्ति गाइड 2027/28** — GTCYES द्वारा प्रकाशित, चीन से खरीदारी पर 24 भाषाओं में एक मुफ़्त गाइड।
+**चीन से खरीद और आपूर्ति गाइड** — GTCYES द्वारा प्रकाशित, चीन से खरीदारी पर 24 भाषाओं में एक मुफ़्त गाइड।
 
 यह रिपॉज़िटरी एक डाउनलोड केंद्र है। यहाँ केवल तैयार फ़ाइलें हैं: कोई कोड नहीं, कोई बिल्ड चरण नहीं, कुछ भी इंस्टॉल करने की ज़रूरत नहीं।
 
@@ -258,7 +274,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 <a name="th"></a>
 ## ไทย
 
-**คู่มือการจัดซื้อและจัดหาสินค้าจากจีน 2027/28** — คู่มือฟรีเรื่องการสั่งซื้อสินค้าจากจีนใน 24 ภาษา จัดทำโดย GTCYES
+**คู่มือการจัดซื้อและจัดหาสินค้าจากจีน** — คู่มือฟรีเรื่องการสั่งซื้อสินค้าจากจีนใน 24 ภาษา จัดทำโดย GTCYES
 
 ที่เก็บโค้ดนี้เป็นศูนย์ดาวน์โหลด ทุกอย่างที่นี่เป็นไฟล์ที่เสร็จสมบูรณ์แล้ว ไม่มีโค้ด ไม่มีขั้นตอนคอมไพล์ และไม่ต้องติดตั้งอะไร
 
@@ -275,7 +291,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 <a name="vi"></a>
 ## Tiếng Việt
 
-**Cẩm nang Thu mua và Cung ứng tại Trung Quốc 2027/28** — cẩm nang miễn phí về mua hàng từ Trung Quốc bằng 24 ngôn ngữ, do GTCYES phát hành.
+**Cẩm nang Thu mua và Cung ứng tại Trung Quốc** — cẩm nang miễn phí về mua hàng từ Trung Quốc bằng 24 ngôn ngữ, do GTCYES phát hành.
 
 Kho lưu trữ này là một trung tâm tải xuống. Mọi thứ ở đây đều là tệp hoàn chỉnh: không có mã nguồn, không có bước biên dịch, không cần cài đặt gì.
 
@@ -292,7 +308,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 <a name="id"></a>
 ## Bahasa Indonesia
 
-**Panduan Pengadaan dan Pemasok di Tiongkok 2027/28** — panduan gratis tentang berbelanja dari Tiongkok dalam 24 bahasa, diterbitkan oleh GTCYES.
+**Panduan Pengadaan dan Pemasok di Tiongkok** — panduan gratis tentang berbelanja dari Tiongkok dalam 24 bahasa, diterbitkan oleh GTCYES.
 
 Repositori ini adalah pusat unduhan. Semua isinya file jadi: tanpa kode, tanpa langkah build, tidak ada yang perlu dipasang.
 
@@ -309,7 +325,7 @@ Situs web www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 6
 <a name="ms"></a>
 ## Bahasa Melayu
 
-**Panduan Perolehan dan Pembekal di China 2027/28** — panduan percuma tentang pembelian dari China dalam 24 bahasa, diterbitkan oleh GTCYES.
+**Panduan Perolehan dan Pembekal di China** — panduan percuma tentang pembelian dari China dalam 24 bahasa, diterbitkan oleh GTCYES.
 
 Repositori ini ialah pusat muat turun. Semua di sini ialah fail siap: tiada kod, tiada langkah bina, tiada apa yang perlu dipasang.
 
@@ -326,7 +342,7 @@ Laman web www.gtcyes.com · E-mel gtcyes.china@gmail.com · WhatsApp +852 4443 6
 <a name="ja"></a>
 ## 日本語
 
-**中国調達・購買実践ガイド 2027/28** — GTCYES が発行する、中国からの調達を扱った 24 言語の無料ガイドです。
+**中国調達・購買実践ガイド** — GTCYES が発行する、中国からの調達を扱った 24 言語の無料ガイドです。
 
 このリポジトリはダウンロードセンターです。ここにあるのは完成したファイルのみで、コードもビルド手順もなく、インストールするものもありません。
 
@@ -341,7 +357,7 @@ Laman web www.gtcyes.com · E-mel gtcyes.china@gmail.com · WhatsApp +852 4443 6
 <a name="ko"></a>
 ## 한국어
 
-**중국 소싱·구매 실무 가이드 2027/28** — GTCYES가 발행한, 중국 구매를 다룬 24개 언어 무료 가이드입니다.
+**중국 소싱·구매 실무 가이드** — GTCYES가 발행한, 중국 구매를 다룬 24개 언어 무료 가이드입니다.
 
 이 저장소는 다운로드 센터입니다. 여기 있는 것은 완성된 파일뿐이며, 코드도 빌드 과정도 없고 설치할 것도 없습니다.
 
@@ -358,7 +374,7 @@ Laman web www.gtcyes.com · E-mel gtcyes.china@gmail.com · WhatsApp +852 4443 6
 <a name="kk"></a>
 ## Қазақша
 
-**Қытайдағы сатып алу және жеткізу жөніндегі нұсқаулық 2027/28** — GTCYES шығарған, Қытайдан сатып алу туралы 24 тілдегі тегін нұсқаулық.
+**Қытайдағы сатып алу және жеткізу жөніндегі нұсқаулық** — GTCYES шығарған, Қытайдан сатып алу туралы 24 тілдегі тегін нұсқаулық.
 
 Бұл репозиторий — жүктеу орталығы. Мұнда тек дайын файлдар бар: код та, құрастыру кезеңі де жоқ, ештеңе орнатудың қажеті жоқ.
 
@@ -375,7 +391,7 @@ Laman web www.gtcyes.com · E-mel gtcyes.china@gmail.com · WhatsApp +852 4443 6
 <a name="uz"></a>
 ## Oʻzbekcha
 
-**Xitoyda xarid va ta'minot bo'yicha qo'llanma 2027/28** — GTCYES tomonidan nashr etilgan, Xitoydan xarid qilish haqidagi 24 tildagi bepul qo'llanma.
+**Xitoyda xarid va ta'minot bo'yicha qo'llanma** — GTCYES tomonidan nashr etilgan, Xitoydan xarid qilish haqidagi 24 tildagi bepul qo'llanma.
 
 Bu repozitoriy — yuklab olish markazi. Bu yerda faqat tayyor fayllar bor: kod ham, yig'ish bosqichi ham yo'q, hech narsa o'rnatish shart emas.
 
@@ -392,7 +408,7 @@ Veb-sayt www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 62
 <a name="my"></a>
 ## မြန်မာ
 
-**တရုတ်နိုင်ငံမှ ဝယ်ယူရေးနှင့် ထောက်ပံ့ရေး လမ်းညွှန် 2027/28** — GTCYES မှ ထုတ်ဝေသော၊ တရုတ်နိုင်ငံမှ ဝယ်ယူမှုအကြောင်း ဘာသာစကား ၂၄ မျိုးဖြင့် အခမဲ့ လမ်းညွှန်ဖြစ်သည်။
+**တရုတ်နိုင်ငံမှ ဝယ်ယူရေးနှင့် ထောက်ပံ့ရေး လမ်းညွှန်** — GTCYES မှ ထုတ်ဝေသော၊ တရုတ်နိုင်ငံမှ ဝယ်ယူမှုအကြောင်း ဘာသာစကား ၂၄ မျိုးဖြင့် အခမဲ့ လမ်းညွှန်ဖြစ်သည်။
 
 ဤ repository သည် ဒေါင်းလုဒ်စင်တာဖြစ်သည်။ ဤနေရာတွင် အပြီးသတ်ဖိုင်များသာ ရှိသည်။ ကုဒ် မပါဝင်ပါ၊ build အဆင့်များ မပါဝင်ပါ၊ ထည့်သွင်းရန် မလိုအပ်ပါ။
 
@@ -409,7 +425,7 @@ Veb-sayt www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 62
 <a name="lo"></a>
 ## ລາວ
 
-**ຄູ່ມືການຈັດຊື້ ແລະ ການສະໜອງສິນຄ້າຈາກຈີນ 2027/28** — ຄູ່ມືຟຣີກ່ຽວກັບການສັ່ງຊື້ສິນຄ້າຈາກຈີນ ໃນ 24 ພາສາ ຈັດພີມໂດຍ GTCYES.
+**ຄູ່ມືການຈັດຊື້ ແລະ ການສະໜອງສິນຄ້າຈາກຈີນ** — ຄູ່ມືຟຣີກ່ຽວກັບການສັ່ງຊື້ສິນຄ້າຈາກຈີນ ໃນ 24 ພາສາ ຈັດພີມໂດຍ GTCYES.
 
 ບ່ອນເກັບນີ້ແມ່ນສູນດາວໂຫຼດ. ທຸກຢ່າງນີ້ແມ່ນໄຟລ໌ທີ່ສຳເລັດແລ້ວ: ບໍ່ມີໂຄດ, ບໍ່ມີຂັ້ນຕອນ build, ບໍ່ຕ້ອງຕິດຕັ້ງຫຍັງ.
 
@@ -425,20 +441,20 @@ Veb-sayt www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 62
 
 ## About this repository · 关于本仓库
 
-**What it is.** A download centre for the China Sourcing & Procurement Guide 2027/28 and its working files. Three folders, finished files only, free to download and share.
+**What it is.** A download centre for one publication — the China Sourcing & Procurement Guide — and the working files that go with it. Three folders, finished files only, free to download and forward.
+
+**Editions.** The guide is revised as rules, prices and practice change; new editions replace the files in place, and earlier editions remain in the commit history. Current edition: 2027/28.
 
 **License.** Free to download, forward and use inside your own organisation. Please don't republish modified copies under your own name. The GTCYES name and logo remain the property of GTCYES.
-
-**Version.** v2.4 · 2027/28 edition · 24 languages, 3 file types.
 
 **Contact.** GTCYES — www.gtcyes.com · gtcyes.china@gmail.com · WhatsApp +852 4443 6216 · WeChat gtcyes_china · Telegram t.me/gtcyes
 
 ---
 
-**它是什么。** 《中国采购与商务实战指南 2027/28》及其配套工作文件的下载中心。三个文件夹，只有成品文件，可自由下载与转发。
+**它是什么。** 一份出版物及其配套工作文件的下载中心——《中国采购与商务实战指南》。三个文件夹，只有成品文件，可自由下载与转发。
+
+**版本。** 手册随规则、价格和实务变化持续修订；新版同名覆盖，旧版保留在提交记录中。当前版本：2027/28。
 
 **许可。** 可免费下载、转发并在自己机构内部使用；请勿修改后以自己名义重新发布。GTCYES 名称与标识归 GTCYES 所有。
 
-**版本。** v2.4 · 2027/28 版 · 24 种语言，3 类文件。
-
-**联系。** GTCYES —— www.gtcyes.com · gtcyes.china@gmail.com · WhatsApp +852 4443 6216 · 微信 gtcyes_china · Telegram t.me/gtcyes
+**联系。** GTCYES — www.gtcyes.com · gtcyes.china@gmail.com · WhatsApp +852 4443 6216 · 微信 gtcyes_china · Telegram t.me/gtcyes
