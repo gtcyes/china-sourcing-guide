@@ -19,11 +19,11 @@ Free · published in 24 languages · current edition 2027/28
 
 ## What this repository is · 这个仓库是什么
 
-The repository currently brings together five finished resources: the **handbook** (PDF), the **supplier toolkit** (Excel), the **manufacturing clusters directory** (Excel), the **trade-fair and industry-cluster calendar** (Excel), and a focused set of **RFQ, quotation-comparison and inspection templates** (Excel). The first four resources are available in the languages listed above; the quick-start templates are currently in English. Everything here is a finished file — nothing to build, nothing to install.
+The repository currently brings together five finished resources: the **handbook** (PDF), the **supplier toolkit** (Excel), the **manufacturing clusters directory** (Excel), the **trade-fair and industry-cluster calendar** (Excel), and a focused set of **RFQ, quotation-comparison and inspection templates** (Excel). All five resources are published in the same 24 languages listed below. Everything here is a finished file — nothing to build, nothing to install.
 
 [Handbook](china-sourcing-handbook/) · [Toolkit](china-supplier-toolkit/) · [Clusters](china-manufacturing-clusters/) · [Calendar](China_Trade_Fair_Industry_Calendar/) · [Templates](china-sourcing-templates/)
 
-目前包含五类成品资料：**采购手册**（PDF）、**供应商工具包**（Excel）、**制造业产业带目录**（Excel）、**展会与产业带日历**（Excel），以及用于询价、比价和出货前验货的**三份快速模板**（Excel，目前仅英文版）；前四类均提供下列语言版本。无需构建，也无需安装。
+目前包含五类成品资料：**采购手册**（PDF）、**供应商工具包**（Excel）、**制造业产业带目录**（Excel）、**展会与产业带日历**（Excel），以及用于询价、比价和出货前验货的**三份快速模板**（Excel）。五类资料均提供下列相同的 24 个语种版本。无需构建，也无需安装。
 
 **Editions change; links don't.** The guide is revised as rules, prices and practice change. A new edition **replaces the files in place, under the same names**, so links on this page — and any link you have already shared — keep working. The edition a file belongs to is printed on its cover page; earlier editions stay available in this repository's commit history.
 
@@ -42,7 +42,7 @@ This repository is a download centre. Everything here is a finished file: no cod
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 ready-to-use procurement worksheets: RFQ, quotation comparison, supplier scorecard, sampling, pre-shipment inspection, payment tracking. One workbook per language.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — 200+ Chinese manufacturing clusters, by province, city and product category, so you know which city to be in.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 exhibitions with dates and schedule status, registration links, venues and nearby manufacturing clusters. One workbook per language.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — three focused Excel worksheets for issuing an RFQ, comparing quotations with weighted scores, and preparing a pre-shipment inspection. English edition only at present; more language versions will be added.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — three focused Excel templates for issuing an RFQ, comparing quotations with weighted scores, and preparing a pre-shipment inspection. All 24 language editions are now available in the templates folder.
 
 **About GTCYES.** We help overseas buyers work directly with Chinese factories: finding and verifying suppliers, visiting the plant before you pay a deposit, following up samples and pre-shipment inspection, and sourcing trips into China's manufacturing clusters. This guide is our method, written down.
 
@@ -61,7 +61,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** —— 19 张可直接使用的采购工作表：询价、比价、供应商评分、打样、出货前验货、付款跟踪。一种语言一个工作簿。
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** —— 200 多个中国制造业集群，按省份、城市和品类编排，告诉你要去的是哪座城市。
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** —— 312 场展会记录，含日期与排期状态、报名链接、场馆信息及周边制造业产业带；一种语言一个工作簿。
-- **[china-sourcing-templates/](china-sourcing-templates/)** —— 三份聚焦实际操作的 Excel 模板，用于发出询价、按权重比较报价和准备出货前验货；目前仅提供英文版，后续将补充更多语言。
+- **[china-sourcing-templates/](china-sourcing-templates/)** — 三份聚焦实际操作的 Excel 模板，用于发出询价、按权重比较报价和准备出货前验货；模板文件夹现已提供全部 24 个语种版本。
 
 **关于 GTCYES。** 我们帮海外买家直接对接中国工厂：寻找并核实供应商、付定金前到厂实地查看、跟进攻样与出货前验货、带客户走访中国产业带。这本手册就是我们做这件事的方法。
 
@@ -80,7 +80,7 @@ Este repositorio es un centro de descargas. Todo lo que hay aquí son archivos t
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 hojas de trabajo de compras listas para usar: solicitud de cotización, comparación de cotizaciones, evaluación de proveedores, muestras, inspección previa al embarque y seguimiento de pagos. Un libro por idioma.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — más de 200 clústeres manufactureros de China, por provincia, ciudad y categoría de producto, para saber en qué ciudad hay que estar.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 exposiciones con fechas y estado del cronograma, enlaces de registro, lugares y grupos de fabricación cercanos. Un libro de trabajo por idioma.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — Tres hojas de trabajo de Excel enfocadas para emitir una solicitud de cotización, comparar cotizaciones con puntajes ponderados y preparar una inspección previa al envío. Edición en inglés únicamente por el momento; Se agregarán más versiones de idiomas.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — tres plantillas de Excel enfocadas para emitir una solicitud de cotización, comparar cotizaciones con puntajes ponderados y preparar una inspección previa al envío. Las ediciones en 24 idiomas ahora están disponibles en la carpeta de plantillas.
 
 **Sobre GTCYES.** Ayudamos a compradores internacionales a trabajar directamente con fábricas chinas: identificar y verificar proveedores, visitar la planta antes de pagar el anticipo, dar seguimiento a muestras e inspecciones previas al embarque, y organizar viajes de compra a los clústeres industriales del país. Esta guía es nuestro método, puesto por escrito.
 
@@ -99,7 +99,7 @@ Este repositório é um centro de downloads. Tudo aqui são arquivos prontos: se
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 planilhas de compras prontas para uso: cotação, comparação de propostas, avaliação de fornecedores, amostras, inspeção antes do embarque e acompanhamento de pagamentos. Uma pasta de trabalho por idioma.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — mais de 200 polos industriais chineses, por província, cidade e categoria de produto, para você saber em qual cidade estar.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 exposições com datas e status de programação, links de inscrição, locais e centros de produção próximos. Uma pasta de trabalho por idioma.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — três planilhas Excel focadas para emitir uma RFQ, comparar cotações com pontuações ponderadas e preparar uma inspeção pré-embarque. Edição em inglês apenas no momento; mais versões em idiomas serão adicionadas.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — três modelos Excel focados para emitir uma RFQ, comparar cotações com pontuações ponderadas e preparar uma inspeção pré-embarque. Todas as edições em 24 idiomas estão agora disponíveis na pasta de modelos.
 
 **Sobre a GTCYES.** Ajudamos compradores estrangeiros a trabalhar diretamente com fábricas chinesas: encontrar e verificar fornecedores, visitar a fábrica antes de pagar o sinal, acompanhar amostras e inspeções antes do embarque, e organizar viagens de compra aos polos industriais da China. Este guia é o nosso método, por escrito.
 
@@ -118,7 +118,7 @@ Ce dépôt est un centre de téléchargement. Tout ici est un fichier finalisé 
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 feuilles de calcul d'achat prêtes à l'emploi : demande de devis, comparaison des offres, évaluation des fournisseurs, échantillons, inspection avant expédition et suivi des paiements. Un classeur par langue.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — plus de 200 pôles industriels chinois, par province, ville et catégorie de produit, pour savoir dans quelle ville aller.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 expositions avec dates et statut du calendrier, liens d'inscription, lieux et pôles de fabrication à proximité. Un cahier d'exercices par langue.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — trois feuilles de calcul Excel ciblées pour émettre une demande de prix, comparer les devis avec des notes pondérées et préparer une inspection avant expédition. Édition anglaise uniquement pour le moment ; d'autres versions linguistiques seront ajoutées.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — trois modèles Excel ciblés pour émettre une demande de prix, comparer les devis avec des notes pondérées et préparer une inspection avant expédition. Les 24 éditions linguistiques sont désormais disponibles dans le dossier des modèles.
 
 **À propos de GTCYES.** Nous aidons les acheteurs étrangers à travailler directement avec les usines chinoises : identifier et vérifier les fournisseurs, visiter l'usine avant de verser l'acompte, suivre les échantillons et l'inspection avant expédition, et organiser des voyages d'achat dans les pôles industriels chinois. Ce guide, c'est notre méthode, mise par écrit.
 
@@ -137,7 +137,7 @@ Dieses Repository ist eine Download-Seite. Hier liegen ausschließlich fertige D
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 sofort nutzbare Beschaffungs-Arbeitsblätter: Anfrage, Angebotsvergleich, Lieferantenbewertung, Muster, Vorversandinspektion und Zahlungsverfolgung. Eine Arbeitsmappe pro Sprache.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — über 200 chinesische Produktionscluster, nach Provinz, Stadt und Produktkategorie, damit klar ist, in welcher Stadt man sein muss.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 Ausstellungen mit Terminen und Zeitplanstatus, Registrierungslinks, Veranstaltungsorten und nahegelegenen Produktionsclustern. Eine Arbeitsmappe pro Sprache.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — Drei gezielte Excel-Arbeitsblätter für die Erstellung einer Angebotsanfrage, den Vergleich von Angeboten mit gewichteten Bewertungen und die Vorbereitung einer Inspektion vor dem Versand. Derzeit nur englische Ausgabe; Weitere Sprachversionen werden hinzugefügt.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — Drei gezielte Excel-Vorlagen für die Erstellung einer Angebotsanfrage, den Vergleich von Angeboten mit gewichteten Bewertungen und die Vorbereitung einer Inspektion vor dem Versand. Alle 24 Sprachausgaben sind jetzt im Vorlagenordner verfügbar.
 
 **Über GTCYES.** Wir bringen ausländische Einkäufer direkt mit chinesischen Fabriken zusammen: Lieferanten finden und prüfen, Werksbesuch vor der Anzahlung, Nachverfolgung von Mustern und Vorversandinspektion sowie Einkaufsreisen in die chinesischen Produktionscluster. Dieser Leitfaden ist unsere Methode, aufgeschrieben.
 
@@ -156,7 +156,7 @@ Questo repository è un centro download. Qui ci sono solo file finiti: nessun co
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 fogli di lavoro per gli acquisti pronti all'uso: richiesta di offerta, confronto delle quotazioni, valutazione dei fornitori, campioni, ispezione prima della spedizione e monitoraggio dei pagamenti. Una cartella di lavoro per lingua.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — oltre 200 distretti industriali cinesi, per provincia, città e categoria di prodotto, per sapere in quale città andare.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 mostre con date e stato del calendario, link per iscriversi, sedi e distretti produttivi vicini. Una cartella di lavoro per lingua.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — tre fogli di lavoro Excel mirati per l'emissione di una richiesta di offerta, il confronto dei preventivi con i punteggi ponderati e la preparazione di un'ispezione pre-spedizione. Attualmente solo edizione inglese; verranno aggiunte più versioni linguistiche.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — tre modelli Excel mirati per l'emissione di una richiesta di offerta, il confronto dei preventivi con i punteggi ponderati e la preparazione di un'ispezione pre-spedizione. Tutte le edizioni in 24 lingue sono ora disponibili nella cartella dei modelli.
 
 **Chi è GTCYES.** Aiutiamo gli acquirenti esteri a lavorare direttamente con le fabbriche cinesi: ricerca e verifica dei fornitori, visita in fabbrica prima del versamento dell'acconto, monitoraggio di campioni e ispezione pre-spedizione, e viaggi di acquisto nei distretti industriali cinesi. Questa guida è il nostro metodo, messo per iscritto.
 
@@ -175,7 +175,7 @@ Bu depo bir indirme merkezidir. Burada yalnızca tamamlanmış dosyalar vardır:
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — kullanıma hazır 19 satın alma çalışma sayfası: teklif talebi, teklif karşılaştırma, tedarikçi puanlama, numune, sevkiyat öncesi denetim ve ödeme takibi. Her dil için bir çalışma kitabı.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — Çin'in 200'den fazla üretim kümesi; eyalet, şehir ve ürün kategorisine göre, hangi şehirde olmanız gerektiğini bilmeniz için.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — Tarihleri ​​ve program durumlarını, kayıt bağlantılarını, mekanları ve yakındaki üretim kümelerini içeren 312 sergi. Dil başına bir çalışma kitabı.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — Teklif talebi yayınlamak, teklifleri ağırlıklı puanlarla karşılaştırmak ve sevkiyat öncesi inceleme hazırlamak için üç odaklı Excel çalışma sayfası. Şu anda yalnızca İngilizce baskısı; daha fazla dil sürümü eklenecektir.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ yayınlamak, teklifleri ağırlıklı puanlarla karşılaştırmak ve sevkiyat öncesi inceleme hazırlamak için üç odaklı Excel şablonu. 24 dil sürümünün tümü artık şablonlar klasöründe mevcuttur.
 
 **GTCYES hakkında.** Yurt dışındaki alıcıların Çinli fabrikalarla doğrudan çalışmasına yardımcı oluyoruz: tedarikçi bulma ve doğrulama, avans ödemesinden önce fabrika ziyareti, numune ve sevkiyat öncesi denetim takibi, Çin'in üretim kümelerine satın alma gezileri. Bu rehber, yöntemimizin yazıya dökülmüş hâlidir.
 
@@ -194,7 +194,7 @@ Web www.gtcyes.com · E-posta gtcyes.china@gmail.com · WhatsApp +852 4443 6216 
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 готовых к работе таблиц закупщика: запрос предложений, сравнение котировок, оценка поставщиков, образцы, предотгрузочная инспекция и контроль платежей. Одна книга на язык.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — более 200 промышленных кластеров Китая по провинциям, городам и товарным категориям — чтобы понимать, в каком городе нужно быть.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 выставок с датами и статусом расписания, ссылками для регистрации, местами проведения и близлежащими производственными кластерами. Одна рабочая тетрадь на каждый язык.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — три специализированных листа Excel для подачи запроса на предложение, сравнения предложений с взвешенными оценками и подготовки предотгрузочной проверки. В настоящее время только английское издание; будут добавлены дополнительные языковые версии.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — три специализированных шаблона Excel для подачи запроса на предложение, сравнения предложений с взвешенными оценками и подготовки предотгрузочной проверки. Все 24 языковые версии теперь доступны в папке шаблонов.
 
 **О GTCYES.** Мы помогаем зарубежным покупателям работать напрямую с китайскими фабриками: находим и проверяем поставщиков, выезжаем на производство до внесения аванса, контролируем образцы и предотгрузочную инспекцию, организуем закупочные поездки по промышленным кластерам Китая. Это руководство — наша методика, изложенная письменно.
 
@@ -211,7 +211,7 @@ Web www.gtcyes.com · E-posta gtcyes.china@gmail.com · WhatsApp +852 4443 6216 
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 ورقة عمل للمشتريات جاهزة للاستخدام: طلب عرض سعر، مقارنة العروض، تقييم الموردين، العينات، الفحص قبل الشحن، ومتابعة الدفع. مصنف واحد لكل لغة.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — أكثر من 200 تجمع صناعي في الصين، حسب المقاطعة والمدينة وفئة المنتج، لتعرف في أي مدينة يجب أن تكون.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 معرضًا مع التواريخ وحالة الجدول الزمني وروابط التسجيل والأماكن ومجموعات التصنيع القريبة. مصنف واحد لكل لغة.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — ثلاث أوراق عمل Excel مركزة لإصدار طلب عرض الأسعار، ومقارنة عروض الأسعار بالدرجات المرجحة، وإعداد فحص ما قبل الشحن. الطبعة الإنجليزية فقط في الوقت الحاضر؛ سيتم إضافة المزيد من إصدارات اللغة.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — ثلاثة قوالب Excel مركزة لإصدار طلب عرض الأسعار، ومقارنة عروض الأسعار بالدرجات المرجحة، وإعداد فحص ما قبل الشحن. جميع إصدارات اللغة الـ 24 متاحة الآن في مجلد القوالب.
 
 **عن GTCYES.** نساعد المشترين الأجانب على التعامل مباشرة مع المصانع الصينية: البحث عن الموردين والتحقق منهم، وزيارة المصنع قبل دفع الدفعة المقدمة، ومتابعة العينات والفحص قبل الشحن، وتنظيم رحلات شراء إلى التجمعات الصناعية في الصين. هذا الدليل هو منهجيتنا مكتوبة.
 
@@ -232,7 +232,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — ۱۹ برگه کاری آماده خرید: استعلام قیمت، مقایسه پیشنهادها، ارزیابی تأمین‌کننده، نمونه، بازرسی پیش از حمل و پیگیری پرداخت. یک کارپوشه برای هر زبان.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — بیش از ۲۰۰ خوشه تولیدی در چین، بر اساس استان، شهر و دسته محصول، تا بدانید در کدام شهر باید باشید.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 نمایشگاه با تاریخ ها و وضعیت برنامه، لینک های ثبت نام، مکان ها و خوشه های تولیدی نزدیک. یک کتاب کار برای هر زبان
-- **[china-sourcing-templates/](china-sourcing-templates/)** — سه کاربرگ متمرکز اکسل برای صدور RFQ، مقایسه نقل قول ها با امتیازات وزنی، و آماده سازی یک بازرسی قبل از ارسال. در حال حاضر فقط نسخه انگلیسی نسخه های زبان بیشتری اضافه خواهد شد.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — سه الگوی متمرکز اکسل برای صدور RFQ، مقایسه قیمت‌ها با امتیازات وزنی، و آماده‌سازی یک بازرسی قبل از ارسال. همه نسخه های 24 زبان اکنون در پوشه الگوها موجود هستند.
 
 **درباره GTCYES.** ما به خریداران خارجی کمک می‌کنیم مستقیم با کارخانه‌های چینی کار کنند: یافتن و راستی‌آزمایی تأمین‌کنندگان، بازدید از کارخانه پیش از پرداخت پیش‌پرداخت، پیگیری نمونه و بازرسی پیش از حمل، و سفرهای خرید به خوشه‌های صنعتی چین. این راهنما روش کار ماست، مکتوب.
 
@@ -253,7 +253,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 تیار شدہ خریداری ورک شیٹس: کوٹیشن طلبی، کوٹیشن کا موازنہ، سپلائر اسکورنگ، نمونے، شپمنٹ سے پہلے معائنہ اور ادائیگی کی پیروی۔ ہر زبان کے لیے ایک ورک بک۔
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — چین کے 200 سے زیادہ صنعتی کلسٹرز، صوبے، شہر اور مصنوعات کی قسم کے مطابق، تاکہ معلوم ہو کہ کس شہر میں جانا ہے۔
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — تاریخوں اور شیڈول کی حیثیت، رجسٹریشن کے لنکس، مقامات اور قریبی مینوفیکچرنگ کلسٹرز کے ساتھ 312 نمائشیں۔ فی زبان ایک ورک بک۔
-- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ جاری کرنے کے لیے تین فوکسڈ ایکسل ورک شیٹس، وزن والے اسکور کے ساتھ کوٹیشنز کا موازنہ، اور شپمنٹ سے پہلے کے معائنہ کی تیاری۔ اس وقت صرف انگریزی ایڈیشن؛ مزید زبان کے ورژن شامل کیے جائیں گے۔
+- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ جاری کرنے کے لیے تین فوکسڈ ایکسل ٹیمپلیٹس، وزن والے اسکور کے ساتھ کوٹیشنز کا موازنہ، اور شپمنٹ سے پہلے کے معائنہ کی تیاری۔ تمام 24 زبانوں کے ایڈیشن اب ٹیمپلیٹس فولڈر میں دستیاب ہیں۔
 
 **GTCYES کے بارے میں۔** ہم بیرونِ ملک خریداروں کو چینی فیکٹریوں کے ساتھ براہِ راست کام کرنے میں مدد دیتے ہیں: سپلائر کی تلاش اور تصدیق، پیشگی ادائیگی سے پہلے فیکٹری کا دورہ، نمونوں اور شپمنٹ سے پہلے معائنے کی پیروی، اور چین کے صنعتی کلسٹرز کے دورے۔ یہ گائیڈ ہمارا طریقۂ کار ہے، تحریری شکل میں۔
 
@@ -274,7 +274,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 तैयार खरीद वर्कशीट: कोटेशन अनुरोध, कोटेशन तुलना, आपूर्तिकर्ता स्कोरिंग, नमूने, शिपमेंट-पूर्व निरीक्षण और भुगतान ट्रैकिंग। हर भाषा के लिए एक वर्कबुक।
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — चीन के 200 से अधिक औद्योगिक क्लस्टर, प्रांत, शहर और उत्पाद श्रेणी के अनुसार, ताकि पता हो किस शहर में जाना है।
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — तारीखों और कार्यक्रम की स्थिति, पंजीकरण लिंक, स्थानों और आस-पास के विनिर्माण समूहों के साथ 312 प्रदर्शनियाँ। प्रति भाषा एक कार्यपुस्तिका.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — आरएफक्यू जारी करने, भारित अंकों के साथ कोटेशन की तुलना करने और प्री-शिपमेंट निरीक्षण तैयार करने के लिए तीन केंद्रित एक्सेल वर्कशीट। वर्तमान में केवल अंग्रेजी संस्करण; अधिक भाषा संस्करण जोड़े जाएंगे।
+- **[china-sourcing-templates/](china-sourcing-templates/)** — आरएफक्यू जारी करने, भारित स्कोर के साथ कोटेशन की तुलना करने और प्री-शिपमेंट निरीक्षण तैयार करने के लिए तीन केंद्रित एक्सेल टेम्पलेट। सभी 24 भाषा संस्करण अब टेम्प्लेट फ़ोल्डर में उपलब्ध हैं।
 
 **GTCYES के बारे में।** हम विदेशी खरीदारों को चीनी फ़ैक्टरियों के साथ सीधे काम करने में मदद करते हैं: आपूर्तिकर्ता खोजना और सत्यापित करना, एडवांस भुगतान से पहले फ़ैक्टरी का दौरा, नमूनों और शिपमेंट-पूर्व निरीक्षण की निगरानी, और चीन के औद्योगिक क्लस्टरों की खरीद यात्राएँ। यह गाइड हमारी कार्यप्रणाली है, लिखित रूप में।
 
@@ -293,7 +293,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — ১৯টি ব্যবহার-প্রস্তুত ক্রয় ওয়ার্কশিট: কোটেশন অনুরোধ, কোটেশন তুলনা, সরবরাহকারী স্কোরিং, নমুনা, চালানের পূর্ববর্তী পরিদর্শন এবং পেমেন্ট ট্র্যাকিং। প্রতি ভাষায় একটি ওয়ার্কবুক।
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — চীনের ২০০টিরও বেশি শিল্প ক্লাস্টার, প্রদেশ, শহর ও পণ্য বিভাগ অনুযায়ী, যাতে বোঝা যায় কোন শহরে যেতে হবে।
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — তারিখ এবং সময়সূচী স্থিতি, নিবন্ধন লিঙ্ক, ভেন্যু এবং কাছাকাছি উত্পাদন ক্লাস্টার সহ 312 প্রদর্শনী। ভাষা প্রতি একটি ওয়ার্কবুক।
-- **[china-sourcing-templates/](china-sourcing-templates/)** — একটি RFQ জারি করার জন্য তিনটি ফোকাসড এক্সেল ওয়ার্কশীট, ওজনযুক্ত স্কোরের সাথে কোটেশনের তুলনা করা এবং একটি প্রি-শিপমেন্ট পরিদর্শন প্রস্তুত করা। বর্তমানে শুধুমাত্র ইংরেজি সংস্করণ; আরো ভাষা সংস্করণ যোগ করা হবে.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — একটি RFQ জারি করার জন্য তিনটি ফোকাসড এক্সেল টেমপ্লেট, ওজনযুক্ত স্কোরের সাথে কোটেশনের তুলনা করা এবং একটি প্রি-শিপমেন্ট পরিদর্শন প্রস্তুত করা। সমস্ত 24 ভাষার সংস্করণ এখন টেমপ্লেট ফোল্ডারে উপলব্ধ।
 
 **GTCYES সম্পর্কে।** আমরা বিদেশি ক্রেতাদের চীনা কারখানার সঙ্গে সরাসরি কাজ করতে সাহায্য করি: সরবরাহকারী খোঁজা ও যাচাই, অগ্রিম দেওয়ার আগে কারখানা পরিদর্শন, নমুনা ও চালানের পূর্ববর্তী পরিদর্শন পর্যবেক্ষণ, এবং চীনের শিল্প ক্লাস্টারে ক্রয় সফর। এই নির্দেশিকা আমাদের পদ্ধতি, লিখিতভাবে।
 
@@ -312,7 +312,7 @@ Website www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 621
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 แผ่นงานจัดซื้อพร้อมใช้: ขอใบเสนอราคา เปรียบเทียบราคา ให้คะแนนผู้ขาย ตัวอย่างสินค้า ตรวจสอบก่อนส่ง และติดตามการชำระเงิน หนึ่งสมุดงานต่อหนึ่งภาษา
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — กลุ่มอุตสาหกรรมในจีนมากกว่า 200 แห่ง แยกตามมณฑล เมือง และหมวดสินค้า เพื่อให้รู้ว่าต้องไปที่เมืองไหน
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — นิทรรศการ 312 รายการพร้อมวันที่และสถานะตารางเวลา ลิงก์การลงทะเบียน สถานที่ และกลุ่มการผลิตในบริเวณใกล้เคียง หนึ่งสมุดงานต่อภาษา
-- **[china-sourcing-templates/](china-sourcing-templates/)** — แผ่นงาน Excel ที่มุ่งเน้นสามแผ่นสำหรับการออก RFQ การเปรียบเทียบราคาด้วยคะแนนถ่วงน้ำหนัก และการเตรียมการตรวจสอบก่อนการจัดส่ง ฉบับภาษาอังกฤษในปัจจุบันเท่านั้น จะมีการเพิ่มเวอร์ชันภาษาเพิ่มเติม
+- **[china-sourcing-templates/](china-sourcing-templates/)** — เทมเพลต Excel ที่เน้นสามแบบสำหรับการออก RFQ การเปรียบเทียบราคาด้วยคะแนนถ่วงน้ำหนัก และการเตรียมการตรวจสอบก่อนการจัดส่ง ขณะนี้มีฉบับภาษาทั้งหมด 24 ฉบับอยู่ในโฟลเดอร์เทมเพลต
 
 **เกี่ยวกับ GTCYES** เราช่วยให้ผู้ซื้อต่างประเทศทำงานกับโรงงานจีนได้โดยตรง ตั้งแต่ค้นหาและตรวจสอบผู้ขาย เข้าตรวจโรงงานก่อนจ่ายเงินมัดจำ ติดตามตัวอย่างและการตรวจสอบก่อนส่งสินค้า ไปจนถึงพาไปดูกลุ่มอุตสาหกรรมในจีน คู่มือนี้คือวิธีการทำงานของเราในฉบับลายลักษณ์อักษร
 
@@ -331,7 +331,7 @@ Kho lưu trữ này là một trung tâm tải xuống. Mọi thứ ở đây đ
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 bảng tính thu mua dùng được ngay: yêu cầu báo giá, so sánh báo giá, chấm điểm nhà cung cấp, mẫu hàng, kiểm hàng trước khi giao và theo dõi thanh toán. Mỗi ngôn ngữ một tệp.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — hơn 200 cụm công nghiệp của Trung Quốc, theo tỉnh, thành phố và ngành hàng, để biết cần đến thành phố nào.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 cuộc triển lãm với ngày và tình trạng lịch trình, liên kết đăng ký, địa điểm và các cụm sản xuất lân cận. Một sổ làm việc cho mỗi ngôn ngữ.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — ba bảng tính Excel tập trung để phát hành RFQ, so sánh các báo giá với điểm số có trọng số và chuẩn bị kiểm tra trước khi giao hàng. Hiện tại chỉ có phiên bản tiếng Anh; nhiều phiên bản ngôn ngữ sẽ được thêm vào.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — ba mẫu Excel tập trung để phát hành RFQ, so sánh các báo giá với điểm số có trọng số và chuẩn bị kiểm tra trước khi giao hàng. Tất cả 24 phiên bản ngôn ngữ hiện có sẵn trong thư mục mẫu.
 
 **Về GTCYES.** Chúng tôi giúp người mua nước ngoài làm việc trực tiếp với nhà máy Trung Quốc: tìm và xác minh nhà cung cấp, đến tận nhà máy trước khi đặt cọc, theo dõi mẫu và kiểm hàng trước khi giao, và tổ chức các chuyến khảo sát cụm công nghiệp tại Trung Quốc. Cẩm nang này chính là phương pháp của chúng tôi, được viết thành sách.
 
@@ -350,7 +350,7 @@ Repositori ini adalah pusat unduhan. Semua isinya file jadi: tanpa kode, tanpa l
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 lembar kerja pengadaan siap pakai: permintaan penawaran, perbandingan penawaran, penilaian pemasok, sampel, inspeksi sebelum pengapalan, dan pemantauan pembayaran. Satu buku kerja per bahasa.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — lebih dari 200 klaster manufaktur di Tiongkok, menurut provinsi, kota, dan kategori produk, supaya tahu harus berada di kota mana.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 pameran dengan tanggal dan status jadwal, tautan pendaftaran, tempat, dan klaster manufaktur terdekat. Satu buku kerja per bahasa.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — tiga lembar kerja Excel terfokus untuk menerbitkan RFQ, membandingkan kutipan dengan skor tertimbang, dan mempersiapkan inspeksi pra-pengiriman. Edisi bahasa Inggris hanya saat ini; lebih banyak versi bahasa akan ditambahkan.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — tiga templat Excel terfokus untuk menerbitkan RFQ, membandingkan kutipan dengan skor tertimbang, dan mempersiapkan inspeksi pra-pengiriman. Semua edisi 24 bahasa kini tersedia di folder templat.
 
 **Tentang GTCYES.** Kami membantu pembeli luar negeri bekerja langsung dengan pabrik di Tiongkok: mencari dan memverifikasi pemasok, mengunjungi pabrik sebelum membayar uang muka, memantau sampel dan inspeksi sebelum pengapalan, serta menyelenggarakan perjalanan pengadaan ke klaster industri Tiongkok. Panduan ini adalah metode kerja kami, dituliskan.
 
@@ -369,7 +369,7 @@ Repositori ini ialah pusat muat turun. Semua di sini ialah fail siap: tiada kod,
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 19 lembar kerja perolehan sedia guna: permintaan sebut harga, perbandingan sebut harga, penilaian pembekal, sampel, pemeriksaan sebelum penghantaran dan pemantauan bayaran. Satu buku kerja setiap bahasa.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — lebih 200 kluster pembuatan di China, mengikut wilayah, bandar dan kategori produk, supaya tahu bandar mana yang perlu dituju.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 pameran dengan tarikh dan status jadual, pautan pendaftaran, tempat dan kelompok pembuatan berdekatan. Satu buku kerja bagi setiap bahasa.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — tiga lembaran kerja Excel tertumpu untuk mengeluarkan RFQ, membandingkan petikan dengan skor wajaran dan menyediakan pemeriksaan pra-penghantaran. Edisi Bahasa Inggeris sahaja pada masa ini; lebih banyak versi bahasa akan ditambah.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — tiga templat Excel tertumpu untuk mengeluarkan RFQ, membandingkan petikan dengan skor wajaran dan menyediakan pemeriksaan pra-penghantaran. Kesemua 24 edisi bahasa kini tersedia dalam folder templat.
 
 **Tentang GTCYES.** Kami membantu pembeli luar negara bekerja terus dengan kilang di China: mencari dan mengesahkan pembekal, melawat kilang sebelum bayaran pendahuluan, memantau sampel dan pemeriksaan sebelum penghantaran, serta menganjurkan lawatan perolehan ke kluster industri China. Panduan ini ialah kaedah kerja kami, ditulis.
 
@@ -388,7 +388,7 @@ Laman web www.gtcyes.com · E-mel gtcyes.china@gmail.com · WhatsApp +852 4443 6
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — すぐ使える購買ワークシート 19 枚。見積依頼、見積比較、サプライヤー評価、サンプル、出荷前検品、支払管理。言語ごとに 1 ブック。
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — 中国の産業クラスター 200 以上を、省・都市・製品カテゴリー別に収録。どの都市に行くべきかが分かります。
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 日付とスケジュール状況、登録リンク、会場、近隣の製造業クラスターをまとめた312件の展示会。言語ごとに1つのワークブック。
-- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ の発行、加重スコアによる見積もりの​​比較、出荷前検査の準備に焦点を当てた 3 つの Excel ワークシート。現時点では英語版のみ。さらに多くの言語バージョンが追加される予定です。
+- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ の発行、加重スコアによる見積の比較、出荷前検査の準備に焦点を当てた 3 つの Excel テンプレート。 24 言語のエディションすべてがテンプレート フォルダーで利用できるようになりました。
 
 **GTCYES について。** 海外のバイヤーが中国の工場と直接取引できるよう支援しています。サプライヤーの探索と実地確認、手付金の支払前の工場訪問、サンプルと出荷前検品のフォロー、中国の産業クラスターへの仕入れ視察まで。このガイドは、私たちの進め方をそのまま文書化したものです。
 
@@ -405,7 +405,7 @@ Laman web www.gtcyes.com · E-mel gtcyes.china@gmail.com · WhatsApp +852 4443 6
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — 바로 쓰는 구매 워크시트 19종: 견적 요청, 견적 비교, 공급업체 평가, 샘플, 선적 전 검품, 결제 관리. 언어별 1개 통합 문서.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — 중국의 산업 클러스터 200여 곳을 성·도시·제품군별로 정리해, 어느 도시로 가야 하는지 알 수 있습니다.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 날짜 및 일정 상태, 등록 링크, 장소 및 인근 제조 클러스터가 포함된 312개 전시회. 언어당 하나의 통합 문서입니다.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ 발행, 견적과 가중치 비교, 선적 전 검사 준비를 위한 세 가지 Excel 워크시트. 현재는 영어판만 제공됩니다. 더 많은 언어 버전이 추가될 예정입니다.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ 발행, 견적과 가중치 비교, 선적 전 검사 준비를 위한 세 가지 Excel 템플릿입니다. 이제 템플릿 폴더에서 24개 언어 버전을 모두 사용할 수 있습니다.
 
 **GTCYES 소개.** 해외 바이어가 중국 공장과 직접 거래하도록 돕습니다. 공급업체 발굴과 실사, 계약금 지급 전 공장 방문, 샘플과 선적 전 검품 관리, 중국 산업 클러스터 구매 시찰까지. 이 가이드는 우리의 방법을 그대로 문서화한 것입니다.
 
@@ -424,7 +424,7 @@ Laman web www.gtcyes.com · E-mel gtcyes.china@gmail.com · WhatsApp +852 4443 6
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — пайдалануға дайын 19 сатып алу кестесі: баға сұрау, ұсыныстарды салыстыру, жеткізушіні бағалау, үлгілер, жөнелту алдындағы инспекция және төлемді қадағалау. Әр тілге бір жұмыс кітабы.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — Қытайдың 200-ден астам өнеркәсіптік кластері, облыс, қала және өнім санаты бойынша — қай қалаға бару керектігін білу үшін.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — Күні мен кесте күйі, тіркеу сілтемелері, орындар және жақын маңдағы өндірістік кластерлері бар 312 көрме. Әр тілге бір жұмыс дәптері.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ шығаруға, баға ұсыныстарын өлшенген ұпайлармен салыстыруға және жөнелту алдындағы тексеруді дайындауға арналған үш бағытталған Excel жұмыс парағы. Қазіргі уақытта тек ағылшын тіліндегі басылым; қосымша тіл нұсқалары қосылады.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ шығаруға, баға ұсыныстарын өлшенген ұпайлармен салыстыруға және жөнелту алдындағы тексеруді дайындауға арналған үш бағдарланған Excel үлгісі. Барлық 24 тілдегі басылымдар енді үлгілер қалтасында қолжетімді.
 
 **GTCYES туралы.** Шетелдік сатып алушыларға қытай фабрикаларымен тікелей жұмыс істеуге көмектесеміз: жеткізушілерді іздеу және тексеру, алдын ала төлемге дейін фабрикаға бару, үлгілер мен жөнелту алдындағы инспекцияны қадағалау, Қытайдың өнеркәсіптік кластерлеріне сатып алу сапарлары. Бұл нұсқаулық — біздің әдісіміздің жазбаша түрі.
 
@@ -443,7 +443,7 @@ Bu repozitoriy — yuklab olish markazi. Bu yerda faqat tayyor fayllar bor: kod 
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — foydalanishga tayyor 19 xarid jadvali: narx so'rovi, takliflarni taqqoslash, ta'minotchini baholash, namunalar, jo'natishdan oldingi inspeksiya va to'lovni kuzatish. Har bir til uchun bitta ish kitobi.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — Xitoyning 200 dan ortiq sanoat klasteri, viloyat, shahar va mahsulot toifasi bo'yicha — qaysi shaharga borish kerakligini bilish uchun.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — Sana va jadval holati, ro'yxatga olish havolalari, joylar va yaqin atrofdagi ishlab chiqarish klasterlari bilan 312 ta ko'rgazma. Har bir til uchun bitta ish kitobi.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ berish, kotirovkalarni vaznli ballar bilan solishtirish va jo'natishdan oldin tekshirishni tayyorlash uchun uchta yo'naltirilgan Excel ish varag'i. Hozirda faqat inglizcha nashr; ko'proq til versiyalari qo'shiladi.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ berish, kotirovkalarni vaznli ballar bilan solishtirish va jo'natishdan oldin tekshirishni tayyorlash uchun uchta yo'naltirilgan Excel shablonlari. Barcha 24 tildagi nashrlar endi andozalar jildida mavjud.
 
 **GTCYES haqida.** Chet el xaridorlariga Xitoy fabrikalari bilan bevosita ishlashda yordam beramiz: ta'minotchilarni topish va tekshirish, avans to'lovidan oldin fabrikaga tashrif, namunalar va jo'natishdan oldingi inspeksiyani kuzatish, Xitoyning sanoat klasterlariga xarid sayohatlari. Bu qo'llanma — bizning uslubimizning yozma ifodasi.
 
@@ -462,7 +462,7 @@ Veb-sayt www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 62
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — အသင့်သုံးနိုင်သော ဝယ်ယူရေး အလုပ်စာရွက် ၁၉ ခု — စျေးနှုန်းတောင်းခံခြင်း၊ စျေးနှုန်းနှိုင်းယှဉ်ခြင်း၊ ပေးသွင်းသူ အမှတ်ပေးခြင်း၊ နမူနာ၊ မတင်ပို့မီ စစ်ဆေးခြင်း၊ ငွေပေးချေမှု ခြေရာခံခြင်း။ ဘာသာစကားတစ်ခုလျှင် workbook တစ်ခု။
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — တရုတ်နိုင်ငံ၏ စက်မှုအစုအဖွဲ့ ၂၀၀ ကျော်ကို ပြည်နယ်၊ မြို့နှင့် ထုတ်ကုန်အမျိုးအစားအလိုက် စီစဉ်ထားသည် — မည်သည့်မြို့သို့ သွားရမည်ကို သိရန်။
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — ရက်စွဲနှင့် အချိန်ဇယားအခြေအနေ၊ မှတ်ပုံတင်လင့်ခ်များ၊ နေရာများနှင့် အနီးနားရှိ ကုန်ထုတ်လုပ်မှုအစုအဖွဲ့များပါရှိသော ပြပွဲ ၃၁၂ ခု။ ဘာသာစကားတစ်ခုလျှင် အလုပ်စာအုပ်တစ်အုပ်။
-- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ ထုတ်ပေးခြင်းအတွက် အာရုံစိုက်ထားသော Excel worksheet သုံးခု၊ ကိုးကားချက်များကို အလေးချိန်ရှိသော ရမှတ်များနှင့် နှိုင်းယှဉ်ကာ ပို့ဆောင်မှုအကြိုစစ်ဆေးခြင်းကို ပြင်ဆင်ခြင်း။ လက်ရှိအချိန်တွင်သာ အင်္ဂလိပ်ထုတ်ဝေမှု; နောက်ထပ် ဘာသာစကား ဗားရှင်းများကို ပေါင်းထည့်ပါမည်။
+- **[china-sourcing-templates/](china-sourcing-templates/)** — RFQ ထုတ်ပေးခြင်းအတွက် အဓိကထား Excel ပုံစံသုံးမျိုး၊ ကိုးကားချက်များကို အလေးချိန်ရှိသော ရမှတ်များနှင့် နှိုင်းယှဉ်ကာ ပို့ဆောင်မှုအကြိုစစ်ဆေးခြင်းကို ပြင်ဆင်ခြင်း။ ဘာသာစကား 24 မျိုးတည်းဖြတ်မှုအားလုံးကို တင်းပလိတ်များဖိုင်တွဲတွင် ယခုရရှိနိုင်ပါပြီ။
 
 **GTCYES အကြောင်း။** နိုင်ငံခြားဝယ်ယူသူများကို တရုတ်စက်ရုံများနှင့် တိုက်ရိုက်အလုပ်လုပ်နိုင်ရန် ကူညီပေးသည် — ပေးသွင်းသူ ရှာဖွေခြင်းနှင့် အတည်ပြုခြင်း၊ စရန်ငွေ မပေးမီ စက်ရုံသို့ သွားရောက်ကြည့်ရှုခြင်း၊ နမူနာနှင့် မတင်ပို့မီ စစ်ဆေးမှုကို ခြေရာခံခြင်း၊ တရုတ်စက်မှုအစုအဖွဲ့များသို့ ဝယ်ယူရေးခရီးစဉ်များ စီစဉ်ခြင်း။ ဤလမ်းညွှန်သည် ကျွန်ုပ်တို့၏ နည်းလမ်းကို စာဖြင့် ရေးချထားခြင်း ဖြစ်သည်။
 
@@ -481,7 +481,7 @@ Veb-sayt www.gtcyes.com · Email gtcyes.china@gmail.com · WhatsApp +852 4443 62
 - **[china-supplier-toolkit/](china-supplier-toolkit/)** — ໃບວຽກຈັດຊື້ 19 ແຜ່ນທີ່ໃຊ້ໄດ້ເລີຍ: ຂໍໃບສະເໜີລາຄາ, ປຽບທຽບລາຄາ, ໃຫ້ຄະແນນຜູ້ສະໜອງ, ຕົວຢ່າງ, ກວດກ່ອນສົ່ງ ແລະ ຕິດຕາມການຊຳລະເງິນ. ໜຶ່ງສະມຸດຕໍ່ໜຶ່ງພາສາ.
 - **[china-manufacturing-clusters/](china-manufacturing-clusters/)** — ຫຼາຍກວ່າ 200 ກຸ່ມອຸດສາຫະກຳຂອງຈີນ ແບ່ງຕາມແຂວງ, ເມືອງ ແລະ ໝວດສິນຄ້າ — ເພື່ອຮູ້ວ່າຕ້ອງໄປເມືອງໃດ.
 - **[China_Trade_Fair_Industry_Calendar/](China_Trade_Fair_Industry_Calendar/)** — 312 ງານວາງສະແດງທີ່ມີວັນທີແລະສະຖານະພາບຕາຕະລາງ, ການເຊື່ອມຕໍ່ການລົງທະບຽນ, ສະຖານທີ່ແລະກຸ່ມການຜະລິດໃກ້ຄຽງ. ປຶ້ມວຽກໜຶ່ງຕໍ່ພາສາ.
-- **[china-sourcing-templates/](china-sourcing-templates/)** — ສາມເອກະສານ Excel ສຸມໃສ່ການອອກ RFQ, ປຽບທຽບວົງຢືມກັບຄະແນນນ້ໍາຫນັກ, ແລະການກະກຽມການກວດກາກ່ອນການຂົນສົ່ງ. ສະບັບພາສາອັງກິດພຽງແຕ່ໃນປັດຈຸບັນ; ສະບັບພາສາເພີ່ມເຕີມຈະຖືກເພີ່ມ.
+- **[china-sourcing-templates/](china-sourcing-templates/)** — ສາມແມ່ແບບ Excel ສຸມໃສ່ການອອກ RFQ, ປຽບທຽບວົງຢືມກັບຄະແນນນ້ໍາຫນັກ, ແລະການກະກຽມການກວດກາກ່ອນການຂົນສົ່ງ. ສະບັບພາສາທັງໝົດ 24 ສະບັບແມ່ນມີຢູ່ໃນໂຟນເດີແມ່ແບບແລ້ວ.
 
 **ກ່ຽວກັບ GTCYES.** ພວກເຮົາຊ່ວຍຜູ້ຊື້ຕ່າງປະເທດໃຫ້ເຮັດວຽກກັບໂຮງງານຈີນໂດຍກົງ: ຊອກຫາ ແລະ ກວດສອບຜູ້ສະໜອງ, ໄປເບິ່ງໂຮງງານກ່ອນຈ່າຍເງິນມັດຈຳ, ຕິດຕາມຕົວຢ່າງ ແລະ ການກວດກ່ອນສົ່ງ, ແລະ ຈັດທັດສະນະສຶກສາໄປກຸ່ມອຸດສາຫະກຳຂອງຈີນ. ຄູ່ມືນີ້ແມ່ນວິທີເຮັດວຽກຂອງພວກເຮົາ ທີ່ຂຽນເປັນລາຍລັກອັກສອນ.
 
